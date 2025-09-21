@@ -1,0 +1,21 @@
+<resources>
+
+    <string name="app_name">UsoControlesv4</string>
+
+    <string name="find_beer">Buscar cerveza</string>
+    <string name="brands">Marcas sugeridas</string>
+    <string-array name="beer_colors">
+        <item>Light</item>
+        <item>Amber</item>
+        <item>Brown</item>
+        <item>Dark</item>
+    </string-array>
+
+
+    <string-array name="propinas">
+        <item>5%</item>
+        <item>10%</item>
+        <item>15%</item>
+        <item>20%</item>
+    </string-array>
+</resources>
